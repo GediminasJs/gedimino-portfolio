@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  @apply font-[Nunito] text-lg/10 text-center rounded-xl duration-200;
+}
+body {
+  @apply bg-orange-100;
+}
+h1 {
+  @apply text-5xl;
+}
+h2 {
+  @apply text-3xl;
+}
+h3 {
+  @apply text-2xl;
+}
+button,
+a {
+  @apply hover:bg-orange-400 bg-orange-300 rounded-xl px-2 hover:scale-105;
+}
+a {
+  @apply bg-orange-400 hover:underline rounded-lg;
+}
+main {
+  @apply min-h-[750px] my-10 xl:mx-[25%] mx-10;
+}
+header,
+footer {
+  @apply bg-orange-200 py-5;
+}
+img {
+  @apply w-1/4 shadow-lg shadow-orange-700/50;
+}
+ul {
+  @apply list-disc list-inside;
+}
+.png {
+  @apply shadow-none rounded-none;
+}
