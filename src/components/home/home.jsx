@@ -1,5 +1,4 @@
 import { useState } from "react";
-import image from "../../assets/images/web-development.jpg";
 
 export default () => {
   const [letter, setLetter] = useState("");
@@ -10,8 +9,7 @@ export default () => {
         <h2>Pagrindinis</h2>
         <h3 className="my-10">Gediminas</h3>
         <div className="flex justify-center items-center gap-[20%]">
-          <img src={image} alt="Web development image" />
-          <aside className="*:text-2xl/10">
+          <section className="*:text-2xl/10">
             <p>
               Esu web programuotojas, kuriantis modernias ir patogias naudoti
               svetaines bei aplikacijas.
@@ -21,7 +19,7 @@ export default () => {
               technologijomis, siekdamas užtikrinti greitą veikimą ir gerą
               vartotojo patirtį.
             </p>
-          </aside>
+          </section>
         </div>
       </article>
       <p className="mt-20 mb-10">

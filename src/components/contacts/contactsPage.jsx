@@ -5,7 +5,7 @@ import Contacts from "../footer/contacts";
 
 export default () => (
   <>
-    <div className="h-[200px]"></div>
+    <div className="h-[100px]"></div>
     <Contacts />
     <p className="mt-10 text-xl mb-6">
       Taip pat mane sekti galite socialiniuose tinkluose:
